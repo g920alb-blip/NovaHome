@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOVAHOME | L'essentiel, avec élégance</title>
+<meta name="description" content="NOVAHOME — gadgets maison et objets pratiques au design soigné.">
+<style>
+:root{--ink:#20241f;--olive:#58634e;--gold:#b59b70;--paper:#f7f5f0;--line:#e6e1d7;--muted:#77796f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,sans-serif}
+.announce{background:#20251f;color:#f4efe5;text-align:center;padding:10px;font-size:10px;letter-spacing:.18em;text-transform:uppercase}
+header{height:76px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.logo{font-size:21px;font-weight:700;letter-spacing:.18em}.logo span{color:var(--gold)}
+nav{display:flex;gap:28px;font-size:11px;letter-spacing:.12em;text-transform:uppercase}nav a,.cart{text-decoration:none;color:inherit}
+.cart{border:1px solid #cfc8ba;padding:11px 15px;font-size:11px;letter-spacing:.08em}
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:520px;background:#e9e5dc}
+.copy{padding:85px 10% 75px 14%;display:flex;flex-direction:column;justify-content:center}
+.kicker{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--olive);font-weight:bold}
+h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(42px,5vw,68px);line-height:1.04;letter-spacing:-.04em;margin:22px 0}
+.copy p{font-size:14px;line-height:1.8;color:#62665d;max-width:420px}
+.btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;padding:16px 23px;margin-top:22px;align-self:flex-start;font-size:10px;letter-spacing:.15em;text-transform:uppercase}
+.hero-art{position:relative;overflow:hidden;background:linear-gradient(135deg,#aeb3a2,#e7e0d4 60%,#9b9f8c)}
+.hero-art:before{content:"";position:absolute;inset:13% 22%;border-radius:48% 48% 5px 5px;background:linear-gradient(145deg,#f9f6ed,#c9c4b8);box-shadow:25px 28px 55px #4d4b3b40}
+.hero-art:after{content:"N";position:absolute;inset:0;display:grid;place-items:center;font:italic 180px Georgia;color:#68735e99}
+main{max-width:1120px;margin:auto;padding:75px 6%}
+.intro{text-align:center;margin-bottom:38px}.intro h2,.about h2{font:400 36px Georgia,serif;margin:13px 0}.intro p,.about p{font-size:13px;line-height:1.8;color:var(--muted)}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.product{background:white;padding:12px 12px 20px;border:1px solid #eeeae2}
+.visual{height:230px;display:grid;place-items:center;background:#e9e7df;font-size:74px;color:#59634e}
+.product:nth-child(2) .visual{background:#e2e5dc}.product:nth-child(3) .visual{background:#e9e1d6}
+.product h3{font:400 19px Georgia,serif;margin:18px 9px 7px}.product p{font-size:11px;line-height:1.6;color:var(--muted);margin:0 9px 12px}
+.price{color:var(--ink)!important;font-size:13px!important}.product button{width:calc(100% - 18px);margin:3px 9px 0;padding:13px;background:transparent;border:1px solid #aaa391;cursor:pointer;font-size:10px;letter-spacing:.13em;text-transform:uppercase}
+.about{margin-top:70px;text-align:center;background:#e9e5dc;padding:48px 9%}.about p{max-width:650px;margin:12px auto}
+.notice{margin-top:22px;background:#fff;border-left:3px solid var(--olive);padding:16px;font-size:11px;line-height:1.7;color:#686b62}
+footer{background:#20251f;color:#eee9df;padding:36px 7%;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:11px;line-height:1.8}
+#toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#20251f;color:white;padding:12px 18px;font-size:12px;display:none}
+@media(max-width:700px){header{padding:0 5%}nav{display:none}.hero{grid-template-columns:1fr}.copy{padding:60px 8%}.hero-art{min-height:230px}.products{grid-template-columns:1fr}.visual{height:210px}main{padding:55px 6%}}
+</style></head>
+<body>
+<div class="announce">NOVAHOME · L'ÉLÉGANCE DANS LES PETITS DÉTAILS</div>
+<header><a class="logo" href="#">NOVA<span>HOME</span></a><nav><a href="#collection">Collection</a><a href="#univers">Notre univers</a><a href="#contact">Contact</a></nav><div class="cart">PANIER · <b id="count">0</b></div></header>
+<section class="hero"><div class="copy"><div class="kicker">Maison · quotidien · essentiel</div><h1>L'essentiel,<br>avec élégance.</h1><p>Des gadgets malins et des accessoires soigneusement sélectionnés pour rendre votre maison plus pratique et agréable.</p><a class="btn" href="#collection">Découvrir la collection</a></div><div class="hero-art" role="img" aria-label="Visuel décoratif NOVAHOME"></div></section>
+<main id="collection"><div class="intro"><div class="kicker">La sélection NOVAHOME</div><h2>Les essentiels de la maison</h2><p>Une première collection de produits pratiques au style sobre et moderne.</p></div>
+<div class="products">
+<article class="product"><div class="visual">✧</div><h3>Éclairage LED à détecteur</h3><p>Une lumière pratique pour les placards et les couloirs.</p><p class="price">Prix à confirmer</p><button onclick="add('Éclairage LED à détecteur')">Ajouter à ma sélection</button></article>
+<article class="product"><div class="visual">⌂</div><h3>Distributeur automatique</h3><p>Un accessoire sans contact pour la cuisine ou la salle de bain.</p><p class="price">Prix à confirmer</p><button onclick="add('Distributeur automatique')">Ajouter à ma sélection</button></article>
+<article class="product"><div class="visual">◌</div><h3>Lampe LED rechargeable</h3><p>Un éclairage d'appoint discret pour une ambiance douce.</p><p class="price">Prix à confirmer</p><button onclick="add('Lampe LED rechargeable')">Ajouter à ma sélection</button></article>
+</div>
+<section class="about" id="univers"><div class="kicker">Notre univers</div><h2>Moins, mais mieux choisi.</h2><p>NOVAHOME met à l'honneur les objets utiles, les lignes intemporelles et les petits détails qui simplifient le quotidien.</p></section>
+<div class="notice"><b>Version de démarrage :</b> cette page est une maquette gratuite. Les produits ne sont pas encore reliés à un fournisseur, les prix sont à confirmer et le panier est une simple démonstration. Aucun paiement ni commande réelle n'est possible pour le moment. Avant l'ouverture des ventes, il faudra ajouter les coordonnées de l'entreprise, les conditions de vente, les informations de livraison et de retour, la confidentialité et un paiement sécurisé.</div>
+</main>
+<footer id="contact"><div><b style="letter-spacing:.18em;font-size:15px">NOVAHOME</b><br>L'essentiel, avec élégance.</div><div>Contact : à compléter<br>Belgique</div><div>Mentions légales · Confidentialité · Retours</div></footer>
+<div id="toast"></div>
+<script>let count=0;function add(product){count++;document.getElementById('count').textContent=count;let t=document.getElementById('toast');t.textContent=product+' ajouté(e) à votre sélection (démo)';t.style.display='block';setTimeout(()=>t.style.display='none',2200)}</script>
+</body></html>
